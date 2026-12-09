@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Pass validation with 24 rows, 5 fields, 0 nulls, valid component/environment values, and non-negative numeric fields.","Passed validation (24 rows, 5 columns, 0 nulls; total requests=111757, total storage gb=164).",pass,"Validator check on practice-data.csv (24 records, 0 errors)"
+T02,Missing or empty input,Reject or flag missing/null fields explicitly without silently replacing missing values.,"Flagged missing values on row 0 without imputation (requests: 1 missing, unit cost: 1 missing).",pass,Synthetic T02 test with missing requests and unit cost on row 0
+T03,Constraint violation,Reject or flag records violating constraints (environment in local/preview; storage gb >= 0).,,pass,Synthetic T03 test with environment=production and storage gb=-5 on row 1

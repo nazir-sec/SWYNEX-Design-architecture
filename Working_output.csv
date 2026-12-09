@@ -1,0 +1,18 @@
+1. Stop testing: Stop as soon as the SQLi is confirmed-no dumping data, touching records, or heavy scanning without permission.
+
+2. Note a safe PoC: Save the URL, parameter, request/response, and harmless test input so they can reproduce it safely.
+
+3. Find their contact: Check /.well-known/security.txt, a VDP/bug bounty page, or a security@ address.
+
+4. Report privately: Send the PoC and fix advice (like prepared statements) privately without leaking details.
+
+5. Wait for the patch: Give them time to fix it (often around 90 days) before any public write-up, following their disclosure rules.
+
+
+Stop testing & stick to the RoE: Stop once you spot the SQLi—don't push past what's authorized, dump real data, or touch stuff outside scope.
+
+Verify it's real (no false positives): Double-check the finding manually instead of assuming it's a slam dunk or causing service disruption.
+
+Report privately through official channels: Send the details privately to the authorized contact/owner and keep everything confidential.
+
+Document & give time to fix: Write up what was found, its risk/impact, and how to fix it (like parameterized queries), then give them time to patch before sharing anything publicly.
